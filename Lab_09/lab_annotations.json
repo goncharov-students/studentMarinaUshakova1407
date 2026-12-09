@@ -1,0 +1,188 @@
+{
+  "images": [
+    {
+      "id": 0,
+      "file_name": "carrot.jpg",
+      "width": 960,
+      "height": 1547
+    },
+    {
+      "id": 1,
+      "file_name": "copy_cucumber.jpg",
+      "width": 480,
+      "height": 480
+    },
+    {
+      "id": 2,
+      "file_name": "cucumber.jpg",
+      "width": 960,
+      "height": 960
+    },
+    {
+      "id": 3,
+      "file_name": "dragonfruit.jpg",
+      "width": 960,
+      "height": 784
+    },
+    {
+      "id": 4,
+      "file_name": "mango.jpg",
+      "width": 960,
+      "height": 548
+    },
+    {
+      "id": 5,
+      "file_name": "onion.jpg",
+      "width": 960,
+      "height": 960
+    },
+    {
+      "id": 6,
+      "file_name": "pineapple.jpg",
+      "width": 960,
+      "height": 806
+    },
+    {
+      "id": 7,
+      "file_name": "tomato.jpg",
+      "width": 960,
+      "height": 798
+    }
+  ],
+  "annotations": [
+    {
+      "id": 1,
+      "image_id": 0,
+      "category_id": 3,
+      "bbox": [
+        96,
+        154,
+        768,
+        1237
+      ],
+      "iscrowd": 0,
+      "area": 950016
+    },
+    {
+      "id": 2,
+      "image_id": 1,
+      "category_id": 2,
+      "bbox": [
+        48,
+        48,
+        384,
+        384
+      ],
+      "iscrowd": 0,
+      "area": 147456
+    },
+    {
+      "id": 3,
+      "image_id": 2,
+      "category_id": 2,
+      "bbox": [
+        96,
+        96,
+        768,
+        768
+      ],
+      "iscrowd": 0,
+      "area": 589824
+    },
+    {
+      "id": 4,
+      "image_id": 3,
+      "category_id": 5,
+      "bbox": [
+        96,
+        78,
+        768,
+        627
+      ],
+      "iscrowd": 0,
+      "area": 481536
+    },
+    {
+      "id": 5,
+      "image_id": 4,
+      "category_id": 6,
+      "bbox": [
+        96,
+        54,
+        768,
+        438
+      ],
+      "iscrowd": 0,
+      "area": 336384
+    },
+    {
+      "id": 6,
+      "image_id": 5,
+      "category_id": 4,
+      "bbox": [
+        96,
+        96,
+        768,
+        768
+      ],
+      "iscrowd": 0,
+      "area": 589824
+    },
+    {
+      "id": 7,
+      "image_id": 6,
+      "category_id": 7,
+      "bbox": [
+        96,
+        80,
+        768,
+        644
+      ],
+      "iscrowd": 0,
+      "area": 494592
+    },
+    {
+      "id": 8,
+      "image_id": 7,
+      "category_id": 1,
+      "bbox": [
+        96,
+        79,
+        768,
+        638
+      ],
+      "iscrowd": 0,
+      "area": 489984
+    }
+  ],
+  "categories": [
+    {
+      "id": 1,
+      "name": "tomato"
+    },
+    {
+      "id": 2,
+      "name": "cucumber"
+    },
+    {
+      "id": 3,
+      "name": "carrot"
+    },
+    {
+      "id": 4,
+      "name": "onion"
+    },
+    {
+      "id": 5,
+      "name": "dragonfruit"
+    },
+    {
+      "id": 6,
+      "name": "mango"
+    },
+    {
+      "id": 7,
+      "name": "pineapple"
+    }
+  ]
+}
